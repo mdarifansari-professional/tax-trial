@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Md Arif Ansari - Taxation Law - Faculty Profile</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* CSS RESET & BASE STYLES */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body { 
+    font-family: "Inter", -apple-system, sans-serif; 
+    background: #FAFAFA; /* Off-white background */
+    color: #111; 
+    line-height: 1.6; 
+    overflow-x: hidden; 
+  }
+  a { text-decoration: none; color: inherit; }
+  img { display: block; max-width: 100%; }
+
+  /* TYPOGRAPHY */
+  h1, h2, .serif { font-family: "Source Serif 4", Georgia, serif; }
+  .label { 
+    font-size: 0.75rem; 
+    font-weight: 600; 
+    letter-spacing: 0.1em; 
+    text-transform: uppercase; 
+    margin-bottom: 1rem; 
+    display: block; 
+  }
+
+  /* NAVBAR - Stark and bordered */
+  nav { 
+    position: sticky; top: 0; z-index: 500; 
+    background: #FAFAFA; 
+    border-bottom: 1px solid #111; 
+    height: 70px; 
+    display: flex; align-items: center; justify-content: space-between; 
+    padding: 0 3rem; 
+  }
+  .nav-logo { font-size: 1.25rem; font-weight: 600; letter-spacing: -0.02em; }
+  .nav-links { display: flex; list-style: none; height: 100%; }
+  .nav-links a { 
+    display: flex; align-items: center; padding: 0 1.5rem; 
+    font-size: 0.85rem; font-weight: 500; 
+    border-left: 1px solid transparent; 
+    border-right: 1px solid transparent;
+    transition: all 0.2s;
+  }
+  .nav-links a:hover { background: #111; color: #FAFAFA; }
+  .nav-btn { 
+    font-size: 0.8rem; font-weight: 600; text-transform: uppercase; 
+    color: #FAFAFA; background: #111; 
+    padding: 0.6rem 1.5rem; border-radius: 50px;
+    transition: background 0.2s; 
+  }
+  .nav-btn:hover { background: #333; }
+
+  /* HERO SECTION - Minimal & Structural */
+  .hero { 
+    position: relative; 
+    padding: 8rem 3rem 6rem;
+    border-bottom: 1px solid #111;
+  }
+  .hero-inner { max-width: 1200px; margin: 0 auto; }
+  .hero h1 { 
+    font-size: clamp(3rem, 6vw, 5.5rem); 
+    font-weight: 600; line-height: 1.05; 
+    letter-spacing: -0.03em; 
+    max-width: 900px; margin-bottom: 2rem; 
+  }
+  .hero h1 em { font-style: italic; font-weight: 400; color: #555; }
+  .hero-sub { font-size: 1.1rem; max-width: 600px; color: #444; margin-bottom: 3rem; }
+
+  /* GRID SECTIONS - The Core Layout */
+  .section-wrapper { border-bottom: 1px solid #111; }
+  .section-header { 
+    padding: 4rem 3rem 2rem; 
+    max-width: 1200px; margin: 0 auto; 
+  }
+  .section-header h2 { font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; letter-spacing: -0.02em; }
+  
+  /* WHAT I DO GRID (Like Biogeodynamics Services/Groups) */
+  .wid-grid { 
+    display: grid; grid-template-columns: repeat(3, 1fr); 
+    border-top: 1px solid #111; 
+  }
+  .wid-card { 
+    border-right: 1px solid #111; border-bottom: 1px solid #111; 
+    padding: 3rem; 
+    background: #FAFAFA; transition: background 0.3s, color 0.3s; 
+    position: relative;
+  }
+  .wid-card:nth-child(3n) { border-right: none; } /* Remove right border for last column */
+  .wid-card:hover { background: #111; color: #FAFAFA; }
+  .wid-card:hover .wid-n { color: #FAFAFA; }
+  .wid-card:hover .wid-link { border-color: #FAFAFA; }
+  
+  .wid-n { 
+    font-family: "Source Serif 4", serif; font-size: 3.5rem; 
+    font-weight: 300; color: #ccc; line-height: 1; margin-bottom: 2rem; 
+    transition: color 0.3s;
+  }
+  .wid-card h3 { font-size: 1.25rem; font-weight: 600; margin-bottom: 1rem; }
+  .wid-body { font-size: 0.9rem; line-height: 1.6; margin-bottom: 2rem; opacity: 0.8; }
+  .wid-link { 
+    font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;
+    border-bottom: 1px solid #111; padding-bottom: 0.2rem; display: inline-block; 
+    transition: all 0.3s;
+  }
+
+  /* STANDARD CARDS (Education & Research) */
+  .grid-3 { 
+    display: grid; grid-template-columns: repeat(3, 1fr); 
+    border-top: 1px solid #111;
+  }
+  .card-std { 
+    border-right: 1px solid #111; 
+    display: flex; flex-direction: column; 
+    background: #FAFAFA;
+  }
+  .card-std:last-child { border-right: none; }
+  .card-photo { height: 250px; overflow: hidden; border-bottom: 1px solid #111; }
+  .card-photo img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(100%); transition: filter 0.4s, transform 0.4s; }
+  .card-std:hover .card-photo img { filter: grayscale(0%); transform: scale(1.05); }
+  .card-body { padding: 2rem; flex: 1; }
+  .card-body h3 { font-size: 1.25rem; margin-bottom: 0.5rem; }
+  .card-meta { font-size: 0.8rem; color: #666; margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 0.05em; }
+
+  /* FOOTER */
+  footer { background: #111; color: #FAFAFA; padding: 4rem 3rem 2rem; }
+  .footer-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 3rem; }
+  .footer-logo { font-size: 1.5rem; font-weight: 600; margin-bottom: 1rem; }
+  .footer-col h4 { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: #888; margin-bottom: 1.5rem; }
+  .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.8rem; }
+  .footer-col ul li a { font-size: 0.9rem; color: #ccc; transition: color 0.2s; }
+  .footer-col ul li a:hover { color: #fff; text-decoration: underline; }
+
+  /* RESPONSIVE DESIGN */
+  @media (max-width: 960px) {
+    nav { padding: 0 1.5rem; } 
+    .nav-links { display: none; }
+    .hero { padding: 6rem 1.5rem 4rem; }
+    .section-header { padding: 3rem 1.5rem 1.5rem; }
+    .wid-grid, .grid-3 { grid-template-columns: 1fr; }
+    .wid-card, .card-std { border-right: none; border-bottom: 1px solid #111; }
+    .footer-inner { grid-template-columns: 1fr; gap: 2rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo serif">Md Arif Ansari</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#expertise">Expertise</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#research">Research</a></li>
+  </ul>
+  <a class="nav-btn" href="mailto:mdarifgood@gmail.com">Contact</a>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <span class="label">Taxation Law Faculty</span>
+    <h1>Advancing research in <em>comparative law</em>, corporate taxation, and policy.</h1>
+    <p class="hero-sub">Fostering academic excellence and critical constitutional analysis across international borders.</p>
+    <a class="nav-btn" href="#expertise">Explore My Work</a>
+  </div>
+</header>
+
+<section class="section-wrapper" id="expertise">
+  <div class="section-header">
+    <span class="label">Expertise</span>
+    <h2 class="serif">Core Focus Areas</h2>
+  </div>
+  <div class="wid-grid">
+    <div class="wid-card">
+      <div class="wid-n">01</div>
+      <h3>Corporate Taxation</h3>
+      <div class="wid-body">Investigating the intricacies of corporate tax structures, compliance, and international tax frameworks to address modern economic challenges.</div>
+      <a class="wid-link" href="#research">Learn More</a>
+    </div>
+    <div class="wid-card">
+      <div class="wid-n">02</div>
+      <h3>BEPS 2.0 & Digital Economy</h3>
+      <div class="wid-body">Analyzing the OECD’s Pillar One and Two initiatives, focusing on how global tax systems adapt to highly digitalized business models.</div>
+      <a class="wid-link" href="#research">Learn More</a>
+    </div>
+    <div class="wid-card">
+      <div class="wid-n">03</div>
+      <h3>UK Corporate Tax Law</h3>
+      <div class="wid-body">Researching the UK's Loan Relationship Rules, corporate finance structuring, and the intersection of accounting standards and tax law.</div>
+      <a class="wid-link" href="#research">Learn More</a>
+    </div>
+    <div class="wid-card">
+      <div class="wid-n">04</div>
+      <h3>Transfer Pricing</h3>
+      <div class="wid-body">Examining the arm's length principle and intra-group financing within multinational enterprises.</div>
+      <a class="wid-link" href="#research">Learn More</a>
+    </div>
+    <div class="wid-card">
+      <div class="wid-n">05</div>
+      <h3>Legal Pedagogy</h3>
+      <div class="wid-body">Developing innovative teaching methodologies to equip the next generation of legal scholars with practical and theoretical frameworks.</div>
+      <a class="wid-link" href="#research">Learn More</a>
+    </div>
+    <div class="wid-card">
+      <div class="wid-n">06</div>
+      <h3>Comparative & Constitutional Law</h3>
+      <div class="wid-body">Grounding legal research in comparative constitutional analysis, particularly around minority rights, pluralism, and post-colonial systems.</div>
+      <a class="wid-link" href="#research">Learn More</a>
+    </div>
+  </div>
+</section>
+
+<section class="section-wrapper" id="education">
+  <div class="section-header">
+    <span class="label">Background</span>
+    <h2 class="serif">Education</h2>
+  </div>
+  <div class="grid-3">
+    <div class="card-std">
+      <div class="card-photo"><img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="University"></div>
+      <div class="card-body">
+        <div class="card-meta">2022 — 2023</div>
+        <h3 class="serif">University of Warwick</h3>
+        <p class="wid-body">LLM in International Commercial Law. Distinction in Dissertation.</p>
+      </div>
+    </div>
+    <div class="card-std">
+      <div class="card-photo"><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="University"></div>
+      <div class="card-body">
+        <div class="card-meta">2016 — 2021</div>
+        <h3 class="serif">National Law University</h3>
+        <p class="wid-body">BA LLB (Hons.). Comprehensive foundational training in comparative law and jurisprudence.</p>
+      </div>
+    </div>
+    <div class="card-std">
+      <div class="card-photo"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Research"></div>
+      <div class="card-body">
+        <div class="card-meta">Ongoing</div>
+        <h3 class="serif">Professional Research</h3>
+        <p class="wid-body">Continuous academic publications and research contributions to top legal journals.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-logo serif">Md Arif Ansari</div>
+      <p style="color: #888; font-size: 0.9rem; max-width: 300px;">Advancing academic excellence in global tax structures and comparative law.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Research & Links</h4>
+      <ul>
+        <li><a href="http://dx.doi.org/10.2139/ssrn.6321759" target="_blank">SSRN Dissertation</a></li>
+        <li><a href="#research">BEPS 2.0 Paper</a></li>
+        <li><a href="#research">UK Loan Relations</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:mdarifgood@gmail.com">mdarifgood@gmail.com</a></li>
+        <li><a href="tel:+447741555703">+44 7741 555 703</a></li>
+        <li><a href="https://www.linkedin.com/in/md-arif-ansari123" target="_blank">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
